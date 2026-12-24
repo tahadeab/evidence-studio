@@ -1,5 +1,7 @@
 # Evidence Studio
 
+[![CodeQL](https://github.com/tahadeab/evidence-studio/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/evidence-studio/actions/workflows/codeql.yml)
+
 **Evidence Studio** is an autonomous research workspace for turning a research question into an evidence-led, source-linked report. It provides a focused React dashboard, a durable research-session library, an iterative workflow trail, and structured reports with exactly these sections: **executive summary**, **findings**, and **sources**.
 
 The application supports **OpenAI**, **Anthropic**, **Gemini**, **Groq**, and any compatible model provider. It deliberately keeps external provider credentials in browser memory only: keys are transmitted for the immediate test or research step, are never written to the database or local storage, and disappear when the page is closed.
