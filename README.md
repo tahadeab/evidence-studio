@@ -1,5 +1,7 @@
 # Evidence Studio
 
+> 🧭 **Earlier AI project** on my Full-Stack portfolio account — my current AI Engineering work (LLMs, VLMs, on-device AI, agents & MCP) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
+
 [![CodeQL](https://github.com/tahadeab/evidence-studio/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/evidence-studio/actions/workflows/codeql.yml)
 
 **Evidence Studio** is an autonomous research workspace for turning a research question into an evidence-led, source-linked report. It provides a focused React dashboard, a durable research-session library, an iterative workflow trail, and structured reports with exactly these sections: **executive summary**, **findings**, and **sources**.
